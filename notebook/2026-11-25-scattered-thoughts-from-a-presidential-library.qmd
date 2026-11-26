@@ -1,0 +1,34 @@
+---
+title: "Scattered thoughts from a presidential library"
+description: "On the differences between archives"
+date: 2026-11-25
+---
+
+<!--
+Resolved: no items open. Marker check clean; ready to render.
+
+History of this post, from draft to publication:
+  - The prose is Joel's, dictated and placed verbatim in
+    ~/pmo/inbox/20261126_public-notebook-draft.md on 2026-11-26.
+  - Title, description and date (2026-11-25) are Joel's; the title and
+    description were the dictation's two opening headings.
+  - Mechanical fixes accepted by Joel, 2026-11-26: "did not support the
+    vision" (stray "of" removed), commas for semicolons in the list of
+    archives, "federal government" lowercased, a comma after "since I'm not
+    a historian", no comma in "student librarians and graduate research
+    assistants", "World War II", "50 percent", *hoped* italicized, trailing
+    spaces stripped.
+  - Left as dictated, by choice: "But, if you have questions", "as they have
+    chosen to institutionalize it", "Another fact.", "This fact was a fact".
+-->
+
+I'm sure that many historians have already had the experiences that this notebook is trying to help me make sense of, but since I'm not a historian, they are new to me. Up to now, the only archives I had visited were a government document repository at UNC, the special collections department at Syracuse University, and the manuscript reading room at Yale University. The government document repository was interesting because at that time (2007), I was allowed entry to the stacks and was browsing it as if it were library shelves. This experience was the archive as a thrift shop: I had in mind what I was looking for (citizenship manuals produced by the federal government), but didn't really know what the repository would hold. I knew what departments to look for, and what years, but I didn't have much in the way of a finding aid.
+
+The academic archives have all been prepared by student librarians and graduate research assistants. Their finding aids follow relatively uniform professional standards, but the reading room itself is a hodgepodge of different research projects digging into different collections. It's the archive as an expertly administered record shop: the organization is transparent, and there is some alphabetical serendipity. For example, while you're looking at the correspondence with Rockefeller, the folder of correspondence with Riznik won't take but a few minutes. But, if you have questions about the arrangement of the archive, then there's no one you can ask except other scholars.
+
+The presidential library represents a wholly different form of archive. Here, the entire apparatus is organized around a central purpose (the legacy of the president as they have chosen to institutionalize it). The archival staff specializes in the archive, and all the labor hours that have been put into the collection serve only one collection with one purpose. A question about the difference between the President's Secretary's File and the President's Official File has an answer, one that is discursive and relational, where archivists are peers to researchers. Also, it's federally administered, so there are paper copies of requests in triplicate, in case Congress ever subpoenas the records of who went in and out of the archive and what they were looking at. It's the archive as a jewelry store: everything is highly refined, and everyone expects to find something extremely polished.
+
+Of course, it's also an archive, which means that the form the archive takes as an organization of the research experience matters less than the content of what the boxes and folders actually contain. And here, it's the same story of the difference between expectations and reality. I did not at all find what I expected to find, even though I had held my expectations as loosely as possible going into this archival trip. And what I found was more interesting, in some ways, than what I expected (or *hoped* is a better word).
+
+What I found is helpful in thinking through this question of whether the folks setting up the World War II state were "nervous liberals" or "anxious democrats." It seems to me that they weren't exactly nervous or anxious. In fact, they knew that the American public did not support the vision of democracy that needed to be sold in order to go to war. They knew that convincing the American public to go to war would require strengthening their commitments to democracy. I don't think they harbored any anxiety about the fact that people would have to be persuaded (tricked, coerced, brainwashed, etc.) into being better citizens. This fact was a fact to be worked with, not an intellectual or philosophical problem to be considered. They knew from the records that 50 percent of the public was receptive to an "America First" message, and that the support didn't decay with more exposure. So, they could anticipate that if more people heard an "America First" message than a "Four Freedoms" message, then "America First" would carry the day. Another fact. So, their goal was to win the messaging war. Everyone involved believed that the fate of the world order that would emerge from the war hung on American public opinion. They were only nervous to the extent that they were looking at a battlefield. What I want to think about next as I go through my notes and copies from the archives is how sincerely the elite believed in democracy themselves, and what was at stake for them in the battle for public opinion.
+
